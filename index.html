@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>belladonna.click — Digital Library for Ukrainian Students</title>
+<meta name="claude:search" content="Landing page for belladonna.click, an early-stage digital library and lecture hub for Ukrainian university students. Visitors read about the product and roadmap, open policies and request early access. Styled like an old book library with Ukrainian embroidery accents.">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--paper:#ece0c4;--card:#f5ecd6;--ink:#2b1d14;--wood:#2a1a12;--cream:#f2e6c9;--gold:#c9a24a;--blue:#1f4e79;--line:#a98b55}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--paper:#1d1612;--card:#2a201a;--ink:#eadfc4;--wood:#120c09;--blue:#8db8e0;--line:#6e5a38}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#1d1612;--card:#2a201a;--ink:#eadfc4;--wood:#120c09;--blue:#8db8e0;--line:#6e5a38}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 'EB Garamond',Georgia,serif}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+h1,h2,h3{font-weight:600;line-height:1.2;margin:0 0 .6em}
+h1{font-size:clamp(2rem,5.5vw,3.3rem)}h2{font-size:2rem;text-align:center}h3{font-size:1.3rem}
+a{color:var(--blue)}
+header,footer{background:var(--wood);color:var(--cream)}
+header a,footer a{color:var(--cream)}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding-top:16px;padding-bottom:16px}
+nav b{margin-right:auto;font-size:1.3rem;color:var(--gold)}
+.hero{text-align:center;padding:20px 20px 64px}
+.arch{max-width:760px;margin:auto;padding:80px 24px 40px;border:2px solid var(--gold);border-radius:380px 380px 4px 4px;outline:1px solid var(--gold);outline-offset:6px;background:radial-gradient(ellipse at 50% 0,#6b451f88,transparent 70%)}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:2px 14px;border-radius:20px;font-size:.95rem;margin-bottom:18px}
+.btn{font:600 1.05rem 'EB Garamond',Georgia,serif;cursor:pointer;display:inline-block;margin:6px;padding:11px 24px;border-radius:3px;border:1px solid var(--gold);background:var(--gold);color:#2a1a12;text-decoration:none}
+.btn.alt{background:none;color:var(--cream)}
+header a.btn{color:#2a1a12}header a.btn.alt{color:var(--cream)}
+.stitch{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath fill='%23a8322d' d='M12 0h4v3h-4zM8 3h4v3H8zm8 0h4v3h-4zM4 6h4v3H4zm16 0h4v3h-4zM8 9h4v3H8zm8 0h4v3h-4z'/%3E%3Cpath fill='%23c9a24a' d='M12 6h4v3h-4z'/%3E%3C/svg%3E") repeat-x,#f2e6c9}
+section{padding:56px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.page{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--blue);padding:22px 24px}
+.page p{margin:0}
+.wide{margin-top:20px;border-top-color:var(--gold)}
+ol,ul{padding-left:22px}
+.road{max-width:700px;margin:auto;list-style:none;padding:0}
+.road li{border-left:3px solid var(--gold);padding:0 0 26px 22px}
+.road li:first-child{border-color:var(--blue)}
+.center{text-align:center}
+footer{padding:40px 0 24px;font-size:1rem}
+.link{font:inherit;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:0;margin-right:18px}
+dialog{width:min(580px,92vw);max-height:85vh;overflow:auto;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:4px;padding:24px 28px}
+dialog::backdrop{background:#0f0805cc}
+dialog h4{margin:18px 0 0;font-size:1.1rem}dialog p{margin:4px 0 10px}
+.x{float:right;font-size:1.6rem;background:none;border:0;color:inherit;cursor:pointer}
+label{display:block;margin-bottom:12px}
+input,select{display:block;width:100%;padding:9px;font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px}
+:focus-visible{outline:3px solid #4d8fd1;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap"><b>belladonna.click</b><a href="#why">Why</a><a href="#how">How it works</a><a href="#roadmap">Roadmap</a><a href="#faculty">Faculty</a></nav>
+<div class="hero"><div class="arch">
+<span class="badge">Early Access • In Development</span>
+<h1>Digital Library &amp; Lectures for Ukrainian University Students</h1>
+<p>Access faculty-recommended textbooks, departmental manuals, and online lectures safely from anywhere—organized by university, major, subject, and keywords.</p>
+<button class="btn" data-open="wait">Join Waitlist</button><a class="btn alt" href="#faculty">For Universities &amp; Faculty</a>
+</div></div>
+<div class="stitch" aria-hidden="true"></div>
+</header>
+<main class="wrap">
+<section id="why"><h2>Why We Are Building This</h2>
+<div class="cols">
+<div class="page"><h3>The Challenge</h3><p>Higher education in Ukraine still relies heavily on legacy print textbooks and departmental manuals (methodichki) that are difficult or impossible to find online. Ongoing wartime disruptions, air-raid alerts, and infrastructure outages make visiting physical libraries difficult—and at times unsafe.</p></div>
+<div class="page"><h3>Our Solution</h3><p>belladonna.click brings curated, instructor-recommended study materials and recorded university lectures together in one accessible web and mobile hub—cleanly indexed by discipline, major, and keyword.</p></div>
+</div>
+<div class="page wide"><h3>Built for Resilience</h3><p>Designed with low-bandwidth environments in mind, with planned offline caching so students can keep studying even during power outages or unstable connectivity.</p></div>
+</section>
+<section id="how"><h2>Everything You Need for Your Course in One Place</h2>
+<div class="cols">
+<div class="page"><h3>I. Select Your Track</h3><p>Browse by university, faculty, academic major, and course subject.</p></div>
+<div class="page"><h3>II. Study from Verified Materials</h3><p>Read digitized manuals and recommended literature alongside online lectures from course instructors.</p></div>
+<div class="page"><h3>III. Search &amp; Review Faster</h3><p>Filter by keywords and syllabus topics today—with LLM-powered semantic search and study summaries coming next.</p></div>
+</div></section>
+<section id="roadmap"><h2>Roadmap</h2>
+<ol class="road">
+<li><h3>Phase 1 — MVP (Current Focus)</h3>Web platform launch, structured course catalog, faculty-submitted materials, basic keyword search, and early-access waitlist.</li>
+<li><h3>Phase 2 — Mobile &amp; Scale</h3>iOS &amp; Android apps, offline reading cache, OCR full-text indexing across documents, and ad-supported monetization to keep access free for students.</li>
+<li><h3>Phase 3 — AI Study Layer (Planned)</h3>LLM integration for semantic search, chapter summaries, and citation-backed Q&amp;A grounded strictly in approved course materials.</li>
+</ol></section>
+<section id="faculty"><h2>Built With Faculty &amp; Respect for Copyright</h2>
+<div class="page"><p>We are committed to supporting Ukrainian academia responsibly. belladonna.click focuses on:</p>
+<ul><li>Partnering directly with university departments and instructors to share approved teaching materials and lecture recordings.</li><li>Hosting open-access resources, instructor-authored manuals, and cleared digital editions.</li><li>Maintaining a transparent DMCA &amp; Takedown Policy so rights holders can request immediate removal of any content.</li></ul>
+<p>Contact for academic partnerships or copyright inquiries: <a href="mailto:dev@belladonna.click">dev@belladonna.click</a></p></div></section>
+<section class="center"><h2>Get Early Access</h2><p>Be the first to know when we launch for your university.</p><button class="btn" data-open="wait">Request Early Access</button></section>
+</main>
+<div class="stitch" aria-hidden="true"></div>
+<footer><div class="wrap">
+<div class="cols">
+<p><b>About.</b> Founded in Ukraine by belladonna team. Independent, early-stage EdTech project built to keep higher education accessible regardless of location or safety conditions.</p>
+<p><b>Business Model.</b> Free for students, supported by non-intrusive web and mobile advertising.<br><b>Email:</b> <a href="mailto:dev@belladonna.click">dev@belladonna.click</a></p>
+</div>
+<p><button class="link" data-open="privacy">Privacy Policy</button><button class="link" data-open="terms">Terms of Service</button><button class="link" data-open="copy">Copyright &amp; Takedown</button></p>
+<p>© 2026 belladonna.click. All rights reserved.</p>
+</div></footer>
+
+<dialog id="wait" aria-label="Get Early Access"><button class="x" aria-label="Close">×</button>
+<h3>Get Early Access</h3><p>Be the first to know when we launch for your university.</p>
+<form id="form">
+<label>Email Address<input type="email" name="email" required></label>
+<label>University / Major (Optional)<input name="university"></label>
+<label>I am a<select name="role"><option>Student</option><option>Lecturer</option><option>Partner</option></select></label>
+<button class="btn">Request Early Access</button>
+</form><p id="msg" role="status"></p></dialog>
+
+<dialog id="privacy" aria-label="Privacy Policy"><button class="x" aria-label="Close">×</button><h3>Privacy Policy</h3><p><i>Last updated: 30.12.2026</i></p>
+<p>At belladonna.click, we respect your privacy. This policy explains what information we collect and how we use it.</p>
+<h4>Information We Collect</h4><p>When you join our waitlist or contact us, we may collect your email address, optional university/major details, and your role (student, lecturer, or partner). We also collect basic anonymous usage data (e.g., browser type, pages visited) to improve the website.</p>
+<h4>How We Use Your Information</h4><p>We use your email solely to send product updates, early-access invitations, and respond to inquiries. We do not sell, rent, or trade your personal data.</p>
+<h4>Advertising &amp; Third-Party Services</h4><p>In the future, our platform may display ads from third-party networks to keep core access free for students. These partners may use cookies in accordance with their own privacy policies.</p>
+<h4>Your Rights &amp; Contact</h4><p>You may request deletion of your data at any time by emailing dev@belladonna.click.</p></dialog>
+
+<dialog id="terms" aria-label="Terms of Service"><button class="x" aria-label="Close">×</button><h3>Terms of Service</h3><p><i>Last updated: 30.12.2026</i></p>
+<p>By accessing belladonna.click, you agree to the following terms:</p>
+<h4>Early-Stage Service</h4><p>belladonna.click is currently in early development and provided "as is" without warranties of any kind. Features, availability, and content may change as we build the platform.</p>
+<h4>Educational Use Only</h4><p>All materials, links, and future AI-generated features are intended solely for personal educational use. Users agree not to scrape, redistribute, or misuse the platform.</p>
+<h4>Limitation of Liability</h4><p>belladonna.click is not liable for any inaccuracies in third-party educational materials or temporary service interruptions.</p>
+<h4>Contact</h4><p>Questions regarding these terms may be sent to dev@belladonna.click.</p></dialog>
+
+<dialog id="copy" aria-label="Copyright and Takedown Policy"><button class="x" aria-label="Close">×</button><h3>Copyright &amp; Takedown Policy</h3><p><i>Last updated: 30.12.2026</i></p>
+<p>belladonna.click respects the intellectual property rights of authors, publishers, and educational institutions.</p>
+<p>Our platform prioritizes faculty-submitted materials, open-access resources, and licensed or cleared digital editions. If you are a copyright owner or authorized representative and believe that any content on our platform infringes your rights, please email us at dev@belladonna.click with:</p>
+<ol><li>A description of the copyrighted work.</li><li>The exact URL or location of the material on our site.</li><li>Your contact information and a good-faith statement that the use is unauthorized.</li></ol>
+<p>We review all valid takedown requests promptly and will remove infringing material as quickly as possible.</p></dialog>
+
+<script>
+// Paste your form service URL here (e.g. a Formspree endpoint) when the site is on your own hosting.
+const FORM_ENDPOINT = "";
+document.querySelectorAll("[data-open]").forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+document.querySelectorAll("dialog").forEach(d => {
+  d.querySelector(".x").onclick = () => d.close();
+  d.onclick = e => { if (e.target === d) { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); } };
+});
+const form = document.getElementById("form"), msg = document.getElementById("msg");
+form.onsubmit = async e => {
+  e.preventDefault();
+  const data = new FormData(form);
+  if (!FORM_ENDPOINT) {
+    const body = encodeURIComponent(`Email: ${data.get("email")}\nUniversity / Major: ${data.get("university")}\nRole: ${data.get("role")}`);
+    msg.innerHTML = `Your request is not sent yet. <a href="mailto:dev@belladonna.click?subject=Waitlist&body=${body}">Send it by email</a> to join the waitlist.`;
+    return;
+  }
+  try {
+    const res = await fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error();
+    form.hidden = true;
+    msg.textContent = "Thanks! You’re on the waitlist. We’ll reach out as soon as early access opens.";
+  } catch {
+    msg.textContent = "The request did not go through. Try again or email dev@belladonna.click.";
+  }
+};
+</script>
+</body>
+</html>
